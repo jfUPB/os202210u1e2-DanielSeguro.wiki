@@ -1,3 +1,3 @@
-**# Qué es?**
+# **Qué es?**
 
 El patrón Observer es útil cuando se utiliza la programación basada en eventos. Por ejemplo, supongamos que tenemos un subproceso escuchando un socket, cada vez que se proporciona un mensaje al oyente, queremos alertar a diferentes subprocesos de que se produjo un mensaje. En nuestro caso de estudio, imagina que una cámara web está conectada a la computadora. Cada vez que la webcam detecta un movimiento queremos que el ordenador esté alerta. La computadora tendrá que registrarse en la cámara web para los eventos entrantes. también podemos imaginar un servicio de verificación que recibirá una notificación en caso de que algo salga mal con una parte de la computadora...
