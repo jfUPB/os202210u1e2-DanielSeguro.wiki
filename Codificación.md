@@ -10,7 +10,7 @@ En ambos se deben seguir los siguientes pasos:
 
 1. Clonamos el repositorio localmente.
 
-1. Se utiliza el comando gcc -Wall -c "nombre".c -o "nombre".o para cada uno de los archivos .c del repositorio.
+1. Se utiliza el comando `gcc -Wall -c "nombre".c -o "nombre".o` para cada uno de los archivos .c del repositorio.
 
 1. Luego de ejecutar este comando para todos los archivos .c, tendremos todos los archivos .o
 
