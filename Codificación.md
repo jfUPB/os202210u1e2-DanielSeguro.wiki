@@ -6,3 +6,4 @@ En ambos se deben seguir los siguientes pasos:
 * Se requiere incluir los archivos observer.h y observable.h. Estos archivos son en los que se crearon las estructuras como interfaces con los métodos necesarios para el correcto funcionamiento del patrón observer.
 * En el archivo .c se escribe toda la lógica de los métodos del archivo .h
 
+
