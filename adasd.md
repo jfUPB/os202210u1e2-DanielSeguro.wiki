@@ -49,3 +49,11 @@ Si un usuario escribe ls -la /tmp > output, no se imprimirá nada en la pantalla
 Si el archivo de salida existe antes, el shell lo sobrescribiría (después de truncarlo).
 
 El formato exacto de la redirección es un comando (y posiblemente algunos argumentos) seguido del símbolo de redirección seguido de un nombre de archivo. Los operadores de redirección múltiples o los archivos múltiples a la derecha del signo de redirección son errores.
+
+## **Comandos paralelos**
+Su shell también permitirá al usuario ejecutar comandos paralelos. Esto se logra con el operador ampersand de la siguiente manera:
+
+wish> cmd1 & cmd2 args1 args2 & cmd3 args1
+En este caso, en lugar de ejecutar cmd1y luego esperar a que finalice, su shell debe ejecutar cmd1, cmd2y cmd3(cada uno con los argumentos que el usuario le haya pasado) en paralelo, antes de esperar a que finalice cualquiera de ellos.
+
+Luego, después de iniciar todos esos procesos, debe asegurarse de usar wait() (o waitpid) para esperar a que se completen. Una vez realizados todos los procesos, devuelva el control al usuario como de costumbre (o, si está en modo por lotes, pase a la siguiente línea).
