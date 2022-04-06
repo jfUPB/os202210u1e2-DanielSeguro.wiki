@@ -1,5 +1,6 @@
-# **Shell Unix**
-Problema general
+# **Shell Unix*
+
+## **Problema general**
 Se implementará un intérprete de línea de comandos (CLI) o, como se conoce más comúnmente, un shell. El shell debe funcionar de esta manera básica: cuando escribes un comando, el shell crea un proceso hijo que ejecuta el comando que has introducido y luego solicita más entradas del usuario cuando ha terminado.
 
 # **Especificaciones del programa**
